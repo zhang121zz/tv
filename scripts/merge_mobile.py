@@ -71,6 +71,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", default=SRC_LOCAL if os.path.exists(SRC_LOCAL) else SRC_URL)
     ap.add_argument("--probe", action="store_true")
+    ap.add_argument("--in", dest="src_live", default=LIVE)
     ap.add_argument("--out", default=LIVE)
     args = ap.parse_args()
 
@@ -82,7 +83,7 @@ def main():
         good = set(ok)
         src = [(n, u) for n, u in src if u in good]
 
-    txt = open(LIVE, encoding="utf-8", errors="ignore").read()
+    txt = open(args.src_live, encoding="utf-8", errors="ignore").read()
     lines = txt.splitlines()
     header = lines[0] if lines and lines[0].startswith("#EXTM3U") else "#EXTM3U"
     entries = []
