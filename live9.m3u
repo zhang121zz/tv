@@ -1,10 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺 1.央视",CCTV-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000311/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺 1.央视",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺 1.央视",CCTV-1
 http://120.237.39.10:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="📺 1.央视",CCTV-1
 http://153.0.171.163:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺 1.央视",CCTV-2
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000317/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺 1.央视",CCTV-2
 https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺 1.央视",CCTV-2
@@ -12,11 +16,15 @@ http://153.0.171.163:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-2.png" group-title="📺 1.央视",CCTV-2
 http://222.223.41.27:8888/hls/2/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺 1.央视",CCTV-3
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000359/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺 1.央视",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺 1.央视",CCTV-3
 http://120.237.39.10:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-3.png" group-title="📺 1.央视",CCTV-3
 http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺 1.央视",CCTV-4
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000320/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺 1.央视",CCTV-4
 http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺 1.央视",CCTV-4
@@ -24,11 +32,15 @@ http://219.147.245.238:25480/newlive/live/hls/4/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-4.png" group-title="📺 1.央视",CCTV-4
 http://153.0.171.163:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺 1.央视",CCTV-5
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000360/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺 1.央视",CCTV-5
 http://1.24.39.180:9003/hls/5/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺 1.央视",CCTV-5
 http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="📺 1.央视",CCTV-5
 http://gmxw.7766.org:808/hls/93/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="📺 1.央视",CCTV-5+
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000316/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="📺 1.央视",CCTV-5+
 http://74.91.26.218:82/live/cctv5p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="📺 1.央视",CCTV-5+
@@ -36,9 +48,13 @@ http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png" group-title="📺 1.央视",CCTV-5+
 http://219.147.245.238:25480/newlive/live/hls/6/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="📺 1.央视",CCTV-6
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000361/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="📺 1.央视",CCTV-6
 http://124.90.45.52:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-6.png" group-title="📺 1.央视",CCTV-6
 http://51.75.118.151:20299/cctv6.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="📺 1.央视",CCTV-7
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000318/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="📺 1.央视",CCTV-7
 http://124.90.45.52:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="📺 1.央视",CCTV-7
@@ -46,11 +62,15 @@ http://221.226.51.220:50081/newlive/live/hls/8/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="📺 1.央视",CCTV-7
 http://58.56.162.102:4466/newlive/live/hls/8/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺 1.央视",CCTV-8
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000362/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺 1.央视",CCTV-8
 http://124.90.45.52:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺 1.央视",CCTV-8
 http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-8.png" group-title="📺 1.央视",CCTV-8
 http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺 1.央视",CCTV-9
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000319/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺 1.央视",CCTV-9
 http://74.91.26.218:82/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺 1.央视",CCTV-9
@@ -58,11 +78,15 @@ https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-9.png" group-title="📺 1.央视",CCTV-9
 http://221.226.51.220:50081/newlive/live/hls/10/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="📺 1.央视",CCTV-10
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000321/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="📺 1.央视",CCTV-10
 http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="📺 1.央视",CCTV-10
 http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-10.png" group-title="📺 1.央视",CCTV-10
 http://59.39.89.130:60901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺 1.央视",CCTV-11
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000344/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺 1.央视",CCTV-11
 http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺 1.央视",CCTV-11
@@ -70,11 +94,15 @@ http://124.90.45.52:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-11.png" group-title="📺 1.央视",CCTV-11
 http://124.90.45.52:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺 1.央视",CCTV-12
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000322/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺 1.央视",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺 1.央视",CCTV-12
 http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-12.png" group-title="📺 1.央视",CCTV-12
 http://113.25.252.226:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺 1.央视",CCTV-13
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000345/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺 1.央视",CCTV-13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺 1.央视",CCTV-13
@@ -82,11 +110,15 @@ https://event.pull.hebtv.com/jishi/cp1.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-13.png" group-title="📺 1.央视",CCTV-13
 http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="📺 1.央视",CCTV-14
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000323/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="📺 1.央视",CCTV-14
 https://event.pull.hebtv.com/jishi/cp2.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="📺 1.央视",CCTV-14
 http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-14.png" group-title="📺 1.央视",CCTV-14
 http://219.147.245.238:25480/newlive/live/hls/15/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="📺 1.央视",CCTV-15
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000346/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="📺 1.央视",CCTV-15
 http://124.90.45.52:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="📺 1.央视",CCTV-15
@@ -94,17 +126,23 @@ http://gmxw.7766.org:808/hls/102/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-15.png" group-title="📺 1.央视",CCTV-15
 http://219.147.245.238:25480/newlive/live/hls/16/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="📺 1.央视",CCTV-16
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000364/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="📺 1.央视",CCTV-16
 http://gmxw.7766.org:808/hls/169/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="📺 1.央视",CCTV-16
 http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-16.png" group-title="📺 1.央视",CCTV-16
 http://219.147.245.238:25480/newlive/live/hls/17/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="📺 1.央视",CCTV-17
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000303/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="📺 1.央视",CCTV-17
 http://1.24.39.180:9003/hls/61/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="📺 1.央视",CCTV-17
 http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-17.png" group-title="📺 1.央视",CCTV-17
 http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/CGTN.png" group-title="📺 1.央视",CGTN
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000352/index.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/CGTN.png" group-title="📺 1.央视",CGTN
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/CGTN.png" group-title="📺 1.央视",CGTN
@@ -116,11 +154,15 @@ http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1 group-title="📺 1.央视",重温经典
 http://113.247.237.108:9901/tsfile/live/1031_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="📡 2.卫视",北京卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000302/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="📡 2.卫视",北京卫视
 http://124.90.45.52:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="📡 2.卫视",北京卫视
 http://fuxin.yunjifei.top:999/tsfile/live/0122_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/北京卫视.png" group-title="📡 2.卫视",北京卫视
 http://118.193.115.2:9901/tsfile/live/0122_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="📡 2.卫视",东方卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000309/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="📡 2.卫视",东方卫视
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="📡 2.卫视",东方卫视
@@ -128,11 +170,15 @@ http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东方卫视.png" group-title="📡 2.卫视",东方卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5219953535631090825_hlsb.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="📡 2.卫视",湖南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000324/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="📡 2.卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="📡 2.卫视",湖南卫视
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南卫视.png" group-title="📡 2.卫视",湖南卫视
 http://124.90.45.52:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="📡 2.卫视",浙江卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000305/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="📡 2.卫视",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="📡 2.卫视",浙江卫视
@@ -140,11 +186,15 @@ http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江卫视.png" group-title="📡 2.卫视",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="📡 2.卫视",江苏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000304/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="📡 2.卫视",江苏卫视
 http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="📡 2.卫视",江苏卫视
 http://125.43.249.76:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江苏卫视.png" group-title="📡 2.卫视",江苏卫视
 http://124.90.45.52:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="📡 2.卫视",安徽卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000328/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="📡 2.卫视",安徽卫视
 http://125.43.249.76:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="📡 2.卫视",安徽卫视
@@ -152,15 +202,21 @@ http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/安徽卫视.png" group-title="📡 2.卫视",安徽卫视
 http://124.90.45.52:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="📡 2.卫视",山东卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000301/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="📡 2.卫视",山东卫视
 http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="📡 2.卫视",山东卫视
 http://125.43.249.76:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东卫视.png" group-title="📡 2.卫视",山东卫视
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 #EXTINF:-1 group-title="📡 2.卫视",山东教育卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000331/index.m3u8
+#EXTINF:-1 group-title="📡 2.卫视",山东教育卫视
 http://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
 #EXTINF:-1 group-title="📡 2.卫视",山东教育卫视
 https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡 2.卫视",广东卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000307/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡 2.卫视",广东卫视
 http://tv.8610000.cn:555/gdtv/gdtv.php?id=43
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡 2.卫视",广东卫视
@@ -168,11 +224,15 @@ http://124.90.45.52:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广东卫视.png" group-title="📡 2.卫视",广东卫视
 http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡 2.卫视",深圳卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000308/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡 2.卫视",深圳卫视
 http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡 2.卫视",深圳卫视
 http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/深圳卫视.png" group-title="📡 2.卫视",深圳卫视
 http://45.192.97.170:8880/play/235.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="📡 2.卫视",湖北卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000325/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="📡 2.卫视",湖北卫视
 http://45.192.97.170:8880/play/229.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="📡 2.卫视",湖北卫视
@@ -180,11 +240,15 @@ http://124.90.45.52:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖北卫视.png" group-title="📡 2.卫视",湖北卫视
 http://153.0.171.163:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="📡 2.卫视",河南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000358/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="📡 2.卫视",河南卫视
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="📡 2.卫视",河南卫视
 http://lxajh.top/tv/hn.php?id=hnws
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河南卫视.png" group-title="📡 2.卫视",河南卫视
 http://124.90.45.52:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="📡 2.卫视",河北卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000330/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="📡 2.卫视",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="📡 2.卫视",河北卫视
@@ -192,11 +256,15 @@ http://124.90.45.52:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/河北卫视.png" group-title="📡 2.卫视",河北卫视
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="📡 2.卫视",山西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000032/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="📡 2.卫视",山西卫视
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="📡 2.卫视",山西卫视
 http://124.90.45.52:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山西卫视.png" group-title="📡 2.卫视",山西卫视
 http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="📡 2.卫视",陕西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000397/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="📡 2.卫视",陕西卫视
 http://124.90.45.52:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="📡 2.卫视",陕西卫视
@@ -204,11 +272,15 @@ http://58.56.162.102:4466/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/陕西卫视.png" group-title="📡 2.卫视",陕西卫视
 http://59.39.89.130:60901/tsfile/live/0125_23.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="📡 2.卫视",甘肃卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000349/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="📡 2.卫视",甘肃卫视
 http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="📡 2.卫视",甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png" group-title="📡 2.卫视",甘肃卫视
 http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="📡 2.卫视",宁夏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000395/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="📡 2.卫视",宁夏卫视
 http://45.192.97.170:8880/play/248.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="📡 2.卫视",宁夏卫视
@@ -216,11 +288,15 @@ http://58.56.162.102:4466/newlive/live/hls/43/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png" group-title="📡 2.卫视",宁夏卫视
 http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="📡 2.卫视",青海卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000366/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="📡 2.卫视",青海卫视
 http://45.192.97.170:8880/play/252.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="📡 2.卫视",青海卫视
 http://153.0.171.163:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/青海卫视.png" group-title="📡 2.卫视",青海卫视
 http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="📡 2.卫视",新疆卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000393/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="📡 2.卫视",新疆卫视
 http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="📡 2.卫视",新疆卫视
@@ -228,11 +304,15 @@ http://118.193.115.2:9901/tsfile/live/0110_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/新疆卫视.png" group-title="📡 2.卫视",新疆卫视
 http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="📡 2.卫视",西藏卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000392/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="📡 2.卫视",西藏卫视
 http://45.192.97.170:8880/play/253.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="📡 2.卫视",西藏卫视
 http://58.56.162.102:4466/newlive/live/hls/45/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/西藏卫视.png" group-title="📡 2.卫视",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="📡 2.卫视",云南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000367/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="📡 2.卫视",云南卫视
 https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="📡 2.卫视",云南卫视
@@ -240,11 +320,15 @@ http://112.123.243.37:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/云南卫视.png" group-title="📡 2.卫视",云南卫视
 http://153.0.171.163:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="📡 2.卫视",贵州卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000329/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="📡 2.卫视",贵州卫视
 http://124.90.45.52:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="📡 2.卫视",贵州卫视
 http://153.0.171.163:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/贵州卫视.png" group-title="📡 2.卫视",贵州卫视
 http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="📡 2.卫视",四川卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000348/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="📡 2.卫视",四川卫视
 http://45.192.97.170:8880/play/236.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="📡 2.卫视",四川卫视
@@ -252,11 +336,15 @@ http://153.0.171.163:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/四川卫视.png" group-title="📡 2.卫视",四川卫视
 http://59.39.89.130:60901/tsfile/live/0125_16.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="📡 2.卫视",重庆卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000341/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="📡 2.卫视",重庆卫视
 http://45.192.97.170:8880/play/234.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="📡 2.卫视",重庆卫视
 http://153.0.171.163:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/重庆卫视.png" group-title="📡 2.卫视",重庆卫视
 http://51.75.118.151:20299/cqws.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="📡 2.卫视",广西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000368/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="📡 2.卫视",广西卫视
 http://124.90.45.52:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="📡 2.卫视",广西卫视
@@ -264,11 +352,15 @@ http://153.0.171.163:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广西卫视.png" group-title="📡 2.卫视",广西卫视
 http://113.15.109.216:59901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="📡 2.卫视",江西卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000335/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="📡 2.卫视",江西卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="📡 2.卫视",江西卫视
 http://124.90.45.52:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/江西卫视.png" group-title="📡 2.卫视",江西卫视
 http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="📡 2.卫视",辽宁卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000326/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="📡 2.卫视",辽宁卫视
 http://124.90.45.52:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="📡 2.卫视",辽宁卫视
@@ -276,11 +368,15 @@ http://153.0.171.163:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png" group-title="📡 2.卫视",辽宁卫视
 http://61.136.172.236:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="📡 2.卫视",吉林卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000363/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="📡 2.卫视",吉林卫视
 http://45.192.97.170:8880/play/246.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="📡 2.卫视",吉林卫视
 http://124.90.45.52:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/吉林卫视.png" group-title="📡 2.卫视",吉林卫视
 http://59.39.89.130:60901/tsfile/live/0125_19.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="📡 2.卫视",黑龙江卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000306/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="📡 2.卫视",黑龙江卫视
 http://45.192.97.170:8880/play/232.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="📡 2.卫视",黑龙江卫视
@@ -288,11 +384,15 @@ http://124.90.45.52:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png" group-title="📡 2.卫视",黑龙江卫视
 http://58.56.162.102:4466/newlive/live/hls/27/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="📡 2.卫视",内蒙古卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000398/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="📡 2.卫视",内蒙古卫视
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="📡 2.卫视",内蒙古卫视
 http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png" group-title="📡 2.卫视",内蒙古卫视
 http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="📡 2.卫视",东南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000310/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="📡 2.卫视",东南卫视
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="📡 2.卫视",东南卫视
@@ -300,23 +400,33 @@ http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/东南卫视.png" group-title="📡 2.卫视",东南卫视
 http://124.90.45.52:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="📡 2.卫视",厦门卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000075/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="📡 2.卫视",厦门卫视
 http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="📡 2.卫视",厦门卫视
 http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="📡 2.卫视",厦门卫视
 http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海南卫视.png" group-title="📡 2.卫视",海南卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000347/index.m3u8
+#EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海南卫视.png" group-title="📡 2.卫视",海南卫视
 http://183.223.157.33:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海南卫视.png" group-title="📡 2.卫视",海南卫视
 http://58.56.162.102:4466/newlive/live/hls/30/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="📡 2.卫视",三沙卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000078/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/三沙卫视.png" group-title="📡 2.卫视",三沙卫视
 http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="📡 2.卫视",延边卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000668/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="📡 2.卫视",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="📡 2.卫视",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/延边卫视.png" group-title="📡 2.卫视",延边卫视
 http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
+#EXTINF:-1 group-title="📡 2.卫视",兵团卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000394/index.m3u8
 #EXTINF:-1 group-title="📡 2.卫视",兵团卫视
 http://112.123.243.37:50085/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="📡 2.卫视",兵团卫视
@@ -333,6 +443,8 @@ https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 http://218.206.193.218:8888/hls/67/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/凤凰卫视.png" group-title="📡 2.卫视",凤凰卫视
 http://122.152.202.33/s/81a8a44f/index.m3u8?id=15
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="📡 2.卫视",天津卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000327/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="📡 2.卫视",天津卫视
 http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/天津卫视.png" group-title="📡 2.卫视",天津卫视
@@ -472,11 +584,17 @@ http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东教育.png" group-title="🌅 3.地方-山东",山东教育
 https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东新闻.png" group-title="🌅 3.地方-山东",山东新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000314/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/山东新闻.png" group-title="🌅 3.地方-山东",山东新闻
 http://ls.qingting.fm/live/60180.m3u8
+#EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/烟台公共.png" group-title="🌅 3.地方-山东",烟台公共
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000281/index.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/烟台公共.png" group-title="🌅 3.地方-山东",烟台公共
 http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/烟台新闻综合.png" group-title="🌅 3.地方-山东",烟台新闻综合
 http://live.yantaitv.cn/live/3e81a8879da44c5dadf3bd9c10468e1c/9b776d420ee4438199b7657c8eb88f07-1.m3u8
+#EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/烟台经济科技.png" group-title="🌅 3.地方-山东",烟台经济科技
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000282/index.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/烟台经济科技.png" group-title="🌅 3.地方-山东",烟台经济科技
 http://live.yantaitv.cn/live/27f84144e95a4652ae9e5c211b2a6b55/405f3e33ba384aa0a16014d0becd1261-1.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/武汉一台新闻综合.png" group-title="🏯 3.地方-湖北",武汉一台新闻综合
@@ -706,6 +824,8 @@ http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/文成综合.png" group-title="📻 3.地方-县市台",文成综合
 http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="📻 3.地方-县市台",文物宝库
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000658/index.m3u8
+#EXTINF:-1 group-title="📻 3.地方-县市台",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=d167da4ce68fbf11d1fce7f906f3fcb5&wsTime=1794092667
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/新昌新闻综合.png" group-title="📻 3.地方-县市台",新昌新闻综合
 https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
@@ -747,6 +867,8 @@ http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
 http://stream9.jlntv.cn:80/aac_huadiangb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/梅河口综合.png" group-title="📻 3.地方-县市台",梅河口综合
 http://stream3.jlntv.cn:80/aac_mhkgb/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/梨园.png" group-title="📻 3.地方-县市台",梨园
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000656/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/梨园.png" group-title="📻 3.地方-县市台",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 #EXTINF:-1 group-title="📻 3.地方-县市台",梨园频道
@@ -932,6 +1054,8 @@ https://stream.hrbtv.net/ylpd/sd/live.m3u8
 #EXTINF:-1 tvg-logo="https://tb.zbds.top/logo/哈尔滨生活.png" group-title="🎭 4.娱乐",哈尔滨生活
 http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bWPiC14.png" group-title="🎭 4.娱乐",山东生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000336/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bWPiC14.png" group-title="🎭 4.娱乐",山东生活
 http://ls.qingting.fm/live/60260.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/广德生活.png" group-title="🎭 4.娱乐",广德生活
 https://live.gdtv.ah.cn/live/newsTV.m3u8
@@ -984,6 +1108,8 @@ http://61.221.215.25:8800/hls/49/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/音乐现场.png" group-title="🎵 6.音乐",音乐现场
 https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
 #EXTINF:-1 group-title="🧸 8.少儿",嘉佳卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000074/index.m3u8
+#EXTINF:-1 group-title="🧸 8.少儿",嘉佳卡通
 http://183.234.143.5:85/tsfile/live/1069_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="🧸 8.少儿",广东少儿
 http://183.234.143.5:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -995,6 +1121,8 @@ https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州少儿.png" group-title="🧸 8.少儿",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/金鹰卡通.png" group-title="🧸 8.少儿",金鹰卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002027/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/金鹰卡通.png" group-title="🧸 8.少儿",金鹰卡通
 http://125.43.249.76:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/金鹰卡通.png" group-title="🧸 8.少儿",金鹰卡通
@@ -1027,6 +1155,8 @@ http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
 http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江教科影视.png" group-title="🎥 10.电影",浙江教科影视
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/都市剧场.png" group-title="🎥 10.电影",都市剧场
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002022/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.xn--rgv465a.top/tvlogo/都市剧场.png" group-title="🎥 10.电影",都市剧场
 https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 #EXTINF:-1 group-title="🎥 10.电影",韩国电影1
@@ -2287,3 +2417,521 @@ http://149.62.177.107:9999/TMC/index.m3u8
 http://45.134.141.161:2200/ARG/TNT/index.m3u8
 #EXTINF:-1 group-title="🎬 17.欧美电影",TNT Novelas
 http://45.162.64.114/TNT_NOVELAS/index.m3u8
+#EXTINF:-1 tvg-name="CCTV16-4K" group-title="📶 18.移动线路（山东）",CCTV16-4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000365/index.m3u8
+#EXTINF:-1 tvg-name="CCTV4K" group-title="📶 18.移动线路（山东）",CCTV4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000382/index.m3u8
+#EXTINF:-1 tvg-name="CCTV4欧洲" group-title="📶 18.移动线路（山东）",CCTV4欧洲
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000350/index.m3u8
+#EXTINF:-1 tvg-name="CCTV4美洲" group-title="📶 18.移动线路（山东）",CCTV4美洲
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000351/index.m3u8
+#EXTINF:-1 tvg-name="山东齐鲁" group-title="📶 18.移动线路（山东）",山东齐鲁
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000313/index.m3u8
+#EXTINF:-1 tvg-name="山东体育" group-title="📶 18.移动线路（山东）",山东体育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000315/index.m3u8
+#EXTINF:-1 tvg-name="山东农科" group-title="📶 18.移动线路（山东）",山东农科
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000339/index.m3u8
+#EXTINF:-1 tvg-name="山东少儿" group-title="📶 18.移动线路（山东）",山东少儿
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000340/index.m3u8
+#EXTINF:-1 tvg-name="山东文旅" group-title="📶 18.移动线路（山东）",山东文旅
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000337/index.m3u8
+#EXTINF:-1 tvg-name="山东综艺" group-title="📶 18.移动线路（山东）",山东综艺
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000338/index.m3u8
+#EXTINF:-1 tvg-name="山东购物" group-title="📶 18.移动线路（山东）",山东购物
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000700/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视4K" group-title="📶 18.移动线路（山东）",山东卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000005/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="📶 18.移动线路（山东）",江苏卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000007/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视4K" group-title="📶 18.移动线路（山东）",湖南卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000006/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视4K" group-title="📶 18.移动线路（山东）",浙江卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000008/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="📶 18.移动线路（山东）",东方卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000009/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="📶 18.移动线路（山东）",四川卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000010/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="📶 18.移动线路（山东）",北京卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000001/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="📶 18.移动线路（山东）",深圳卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000004/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视4K" group-title="📶 18.移动线路（山东）",广东卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000003/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视4K" group-title="📶 18.移动线路（山东）",天津卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000016/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="📶 18.移动线路（山东）",重庆卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000014/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="📶 18.移动线路（山东）",辽宁卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000013/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="📶 18.移动线路（山东）",贵州卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000012/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="📶 18.移动线路（山东）",江西卫视4K
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL40000015/index.m3u8
+#EXTINF:-1 tvg-name="农林卫视" group-title="📶 18.移动线路（山东）",农林卫视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000072/index.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" group-title="📶 18.移动线路（山东）",CHC动作电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002030/index.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="📶 18.移动线路（山东）",CHC家庭影院
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002028/index.m3u8
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="📶 18.移动线路（山东）",CHC影迷电影
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002029/index.m3u8
+#EXTINF:-1 tvg-name="东方财经" group-title="📶 18.移动线路（山东）",东方财经
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002025/index.m3u8
+#EXTINF:-1 tvg-name="动漫秀场" group-title="📶 18.移动线路（山东）",动漫秀场
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002000/index.m3u8
+#EXTINF:-1 tvg-name="法治天地" group-title="📶 18.移动线路（山东）",法治天地
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002010/index.m3u8
+#EXTINF:-1 tvg-name="精彩影视" group-title="📶 18.移动线路（山东）",精彩影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002012/index.m3u8
+#EXTINF:-1 tvg-name="环球旅游" group-title="📶 18.移动线路（山东）",环球旅游
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000643/index.m3u8
+#EXTINF:-1 tvg-name="纪实科教" group-title="📶 18.移动线路（山东）",纪实科教
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000332/index.m3u8
+#EXTINF:-1 tvg-name="金色学堂" group-title="📶 18.移动线路（山东）",金色学堂
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002018/index.m3u8
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="📶 18.移动线路（山东）",金鹰纪实
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000334/index.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通-标清" group-title="📶 18.移动线路（山东）",金鹰卡通-标清
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000047/index.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="📶 18.移动线路（山东）",卡酷少儿
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000661/index.m3u8
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="📶 18.移动线路（山东）",快乐垂钓
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000648/index.m3u8
+#EXTINF:-1 tvg-name="乐游" group-title="📶 18.移动线路（山东）",乐游
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002016/index.m3u8
+#EXTINF:-1 tvg-name="汽摩" group-title="📶 18.移动线路（山东）",汽摩
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000711/index.m3u8
+#EXTINF:-1 tvg-name="求索纪录" group-title="📶 18.移动线路（山东）",求索纪录
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000667/index.m3u8
+#EXTINF:-1 tvg-name="生活时尚" group-title="📶 18.移动线路（山东）",生活时尚
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002019/index.m3u8
+#EXTINF:-1 tvg-name="书画" group-title="📶 18.移动线路（山东）",书画
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000651/index.m3u8
+#EXTINF:-1 tvg-name="武术世界" group-title="📶 18.移动线路（山东）",武术世界
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000657/index.m3u8
+#EXTINF:-1 tvg-name="优漫卡通" group-title="📶 18.移动线路（山东）",优漫卡通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000049/index.m3u8
+#EXTINF:-1 tvg-name="优优宝贝" group-title="📶 18.移动线路（山东）",优优宝贝
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000641/index.m3u8
+#EXTINF:-1 tvg-name="游戏风云" group-title="📶 18.移动线路（山东）",游戏风云
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002024/index.m3u8
+#EXTINF:-1 tvg-name="中国交通" group-title="📶 18.移动线路（山东）",中国交通
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000073/index.m3u8
+#EXTINF:-1 tvg-name="NBL" group-title="📶 18.移动线路（山东）",NBL
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002032/index.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" group-title="📶 18.移动线路（山东）",四海钓鱼
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000674/index.m3u8
+#EXTINF:-1 tvg-name="财富天下" group-title="📶 18.移动线路（山东）",财富天下
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000607/index.m3u8
+#EXTINF:-1 tvg-name="短剧" group-title="📶 18.移动线路（山东）",短剧
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002031/index.m3u8
+#EXTINF:-1 tvg-name="电影大片" group-title="📶 18.移动线路（山东）",电影大片
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002033/index.m3u8
+#EXTINF:-1 tvg-name="CETV-1" group-title="📶 18.移动线路（山东）",CETV-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000076/index.m3u8
+#EXTINF:-1 tvg-name="CETV-2" group-title="📶 18.移动线路（山东）",CETV-2
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000077/index.m3u8
+#EXTINF:-1 tvg-name="CETV-4" group-title="📶 18.移动线路（山东）",CETV-4
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000666/index.m3u8
+#EXTINF:-1 tvg-name="快乐购物" group-title="📶 18.移动线路（山东）",快乐购物
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000709/index.m3u8
+#EXTINF:-1 tvg-name="好享购物" group-title="📶 18.移动线路（山东）",好享购物
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000671/index.m3u8
+#EXTINF:-1 tvg-name="CGTN俄语" group-title="📶 18.移动线路（山东）",CGTN俄语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000357/index.m3u8
+#EXTINF:-1 tvg-name="CGTN法语" group-title="📶 18.移动线路（山东）",CGTN法语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000355/index.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" group-title="📶 18.移动线路（山东）",CGTN纪录
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000353/index.m3u8
+#EXTINF:-1 tvg-name="CGTN西语" group-title="📶 18.移动线路（山东）",CGTN西语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000354/index.m3u8
+#EXTINF:-1 tvg-name="CGTN阿语" group-title="📶 18.移动线路（山东）",CGTN阿语
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000356/index.m3u8
+#EXTINF:-1 tvg-name="山东交通广播" group-title="📶 18.移动线路（山东）",山东交通广播
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00003002/index.m3u8
+#EXTINF:-1 tvg-name="山东经济广播" group-title="📶 18.移动线路（山东）",山东经济广播
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00003001/index.m3u8
+#EXTINF:-1 tvg-name="睛彩竞技" group-title="📶 18.移动线路（山东）",睛彩竞技
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000020000011528/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="睛彩竞技" group-title="📶 18.移动线路（山东）",睛彩竞技
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000027691/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="睛彩篮球" group-title="📶 18.移动线路（山东）",睛彩篮球
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000020000011529/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="睛彩青少" group-title="📶 18.移动线路（山东）",睛彩青少
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000020000031315/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="睛彩青少" group-title="📶 18.移动线路（山东）",睛彩青少
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000015560/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="睛彩广场舞" group-title="📶 18.移动线路（山东）",睛彩广场舞
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000020000011523/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="睛彩广场舞" group-title="📶 18.移动线路（山东）",睛彩广场舞
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000002809/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-3D" group-title="📶 18.移动线路（山东）",咪视界-3D
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000027638/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="至臻视界4K" group-title="📶 18.移动线路（山东）",至臻视界4K
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000015686/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-4K" group-title="📶 18.移动线路（山东）",咪视界-4K
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000005180/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-01" group-title="📶 18.移动线路（山东）",咪视界-01
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000005308/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-02" group-title="📶 18.移动线路（山东）",咪视界-02
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000005969/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-03" group-title="📶 18.移动线路（山东）",咪视界-03
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000007218/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-04" group-title="📶 18.移动线路（山东）",咪视界-04
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000008001/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-05" group-title="📶 18.移动线路（山东）",咪视界-05
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000008176/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-06" group-title="📶 18.移动线路（山东）",咪视界-06
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000008379/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-07" group-title="📶 18.移动线路（山东）",咪视界-07
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000010129/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-08" group-title="📶 18.移动线路（山东）",咪视界-08
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000010948/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-09" group-title="📶 18.移动线路（山东）",咪视界-09
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000028638/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-10" group-title="📶 18.移动线路（山东）",咪视界-10
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000001000031494/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-11" group-title="📶 18.移动线路（山东）",咪视界-11
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000005837/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-12" group-title="📶 18.移动线路（山东）",咪视界-12
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000000097/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-13" group-title="📶 18.移动线路（山东）",咪视界-13
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000002019/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-14" group-title="📶 18.移动线路（山东）",咪视界-14
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000003915/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-15" group-title="📶 18.移动线路（山东）",咪视界-15
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000004193/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-16" group-title="📶 18.移动线路（山东）",咪视界-16
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000006077/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-17" group-title="📶 18.移动线路（山东）",咪视界-17
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000006658/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-18" group-title="📶 18.移动线路（山东）",咪视界-18
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000009788/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-19" group-title="📶 18.移动线路（山东）",咪视界-19
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000010833/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-20" group-title="📶 18.移动线路（山东）",咪视界-20
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000011297/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-21" group-title="📶 18.移动线路（山东）",咪视界-21
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000011518/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-22" group-title="📶 18.移动线路（山东）",咪视界-22
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000012558/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-23" group-title="📶 18.移动线路（山东）",咪视界-23
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000012616/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-24" group-title="📶 18.移动线路（山东）",咪视界-24
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000019839/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-25" group-title="📶 18.移动线路（山东）",咪视界-25
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000021904/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-26" group-title="📶 18.移动线路（山东）",咪视界-26
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000023434/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-27" group-title="📶 18.移动线路（山东）",咪视界-27
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000025380/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="咪视界-28" group-title="📶 18.移动线路（山东）",咪视界-28
+http://ucdn-zte.sd.chinamobile.com:8089/000000001001/3000000010000031669/1.m3u8?channel-id=FifastbLive
+#EXTINF:-1 tvg-name="潍坊新闻综合" group-title="📶 18.移动线路（山东）",潍坊新闻综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000215/index.m3u8
+#EXTINF:-1 tvg-name="潍坊经济生活" group-title="📶 18.移动线路（山东）",潍坊经济生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000216/index.m3u8
+#EXTINF:-1 tvg-name="潍坊公共" group-title="📶 18.移动线路（山东）",潍坊公共
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000217/index.m3u8
+#EXTINF:-1 tvg-name="潍坊科教文化" group-title="📶 18.移动线路（山东）",潍坊科教文化
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000218/index.m3u8
+#EXTINF:-1 tvg-name="济南新闻综合" group-title="📶 18.移动线路（山东）",济南新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000312/index.m3u8
+#EXTINF:-1 tvg-name="济南都市" group-title="📶 18.移动线路（山东）",济南都市
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000062/index.m3u8
+#EXTINF:-1 tvg-name="济南生活" group-title="📶 18.移动线路（山东）",济南生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000063/index.m3u8
+#EXTINF:-1 tvg-name="济南文旅体育" group-title="📶 18.移动线路（山东）",济南文旅体育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000064/index.m3u8
+#EXTINF:-1 tvg-name="济南教育" group-title="📶 18.移动线路（山东）",济南教育
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000069/index.m3u8
+#EXTINF:-1 tvg-name="济南鲁中" group-title="📶 18.移动线路（山东）",济南鲁中
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000244/index.m3u8
+#EXTINF:-1 tvg-name="青岛QTV-1" group-title="📶 18.移动线路（山东）",青岛QTV-1
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000500/index.m3u8
+#EXTINF:-1 tvg-name="青岛QTV-2" group-title="📶 18.移动线路（山东）",青岛QTV-2
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000501/index.m3u8
+#EXTINF:-1 tvg-name="青岛QTV-3" group-title="📶 18.移动线路（山东）",青岛QTV-3
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000502/index.m3u8
+#EXTINF:-1 tvg-name="青岛QTV-4" group-title="📶 18.移动线路（山东）",青岛QTV-4
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000503/index.m3u8
+#EXTINF:-1 tvg-name="青岛QTV-5" group-title="📶 18.移动线路（山东）",青岛QTV-5
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000505/index.m3u8
+#EXTINF:-1 tvg-name="淄博新闻综合" group-title="📶 18.移动线路（山东）",淄博新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000292/index.m3u8
+#EXTINF:-1 tvg-name="淄博新闻综合" group-title="📶 18.移动线路（山东）",淄博新闻综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000283/index.m3u8
+#EXTINF:-1 tvg-name="淄博民生" group-title="📶 18.移动线路（山东）",淄博民生
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000294/index.m3u8
+#EXTINF:-1 tvg-name="淄博文旅" group-title="📶 18.移动线路（山东）",淄博文旅
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000293/index.m3u8
+#EXTINF:-1 tvg-name="淄博影视" group-title="📶 18.移动线路（山东）",淄博影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001037/index.m3u8
+#EXTINF:-1 tvg-name="枣庄新闻综合" group-title="📶 18.移动线路（山东）",枣庄新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001025/index.m3u8
+#EXTINF:-1 tvg-name="东营新闻综合" group-title="📶 18.移动线路（山东）",东营新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000226/index.m3u8
+#EXTINF:-1 tvg-name="东营公共" group-title="📶 18.移动线路（山东）",东营公共
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000227/index.m3u8
+#EXTINF:-1 tvg-name="烟台新闻" group-title="📶 18.移动线路（山东）",烟台新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000280/index.m3u8
+#EXTINF:-1 tvg-name="烟台影视" group-title="📶 18.移动线路（山东）",烟台影视
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000283/index.m3u8
+#EXTINF:-1 tvg-name="枣庄新闻综合" group-title="📶 18.移动线路（山东）",枣庄新闻综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001025/index.m3u8
+#EXTINF:-1 tvg-name="枣庄经济生活" group-title="📶 18.移动线路（山东）",枣庄经济生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001026/index.m3u8
+#EXTINF:-1 tvg-name="济宁综合" group-title="📶 18.移动线路（山东）",济宁综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000240/index.m3u8
+#EXTINF:-1 tvg-name="济宁文旅" group-title="📶 18.移动线路（山东）",济宁文旅
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000241/index.m3u8
+#EXTINF:-1 tvg-name="济宁生活" group-title="📶 18.移动线路（山东）",济宁生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000239/index.m3u8
+#EXTINF:-1 tvg-name="泰安综合" group-title="📶 18.移动线路（山东）",泰安综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000269/index.m3u8
+#EXTINF:-1 tvg-name="泰安经济生活" group-title="📶 18.移动线路（山东）",泰安经济生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000270/index.m3u8
+#EXTINF:-1 tvg-name="威海新闻" group-title="📶 18.移动线路（山东）",威海新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000274/index.m3u8
+#EXTINF:-1 tvg-name="威海海洋生活" group-title="📶 18.移动线路（山东）",威海海洋生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000275/index.m3u8
+#EXTINF:-1 tvg-name="日照新闻" group-title="📶 18.移动线路（山东）",日照新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000262/index.m3u8
+#EXTINF:-1 tvg-name="日照科教" group-title="📶 18.移动线路（山东）",日照科教
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00000263/index.m3u8
+#EXTINF:-1 tvg-name="临沂综合" group-title="📶 18.移动线路（山东）",临沂综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000120/index.m3u8
+#EXTINF:-1 tvg-name="临沂经济生活" group-title="📶 18.移动线路（山东）",临沂经济生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000256/index.m3u8
+#EXTINF:-1 tvg-name="德州新闻" group-title="📶 18.移动线路（山东）",德州新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000206/index.m3u8
+#EXTINF:-1 tvg-name="德州生活" group-title="📶 18.移动线路（山东）",德州生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000207/index.m3u8
+#EXTINF:-1 tvg-name="聊城综合" group-title="📶 18.移动线路（山东）",聊城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000250/index.m3u8
+#EXTINF:-1 tvg-name="聊城民生" group-title="📶 18.移动线路（山东）",聊城民生
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000251/index.m3u8
+#EXTINF:-1 tvg-name="滨州新闻" group-title="📶 18.移动线路（山东）",滨州新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000220/index.m3u8
+#EXTINF:-1 tvg-name="滨州民生" group-title="📶 18.移动线路（山东）",滨州民生
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000221/index.m3u8
+#EXTINF:-1 tvg-name="菏泽-1" group-title="📶 18.移动线路（山东）",菏泽-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000232/index.m3u8
+#EXTINF:-1 tvg-name="菏泽-2" group-title="📶 18.移动线路（山东）",菏泽-2
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000234/index.m3u8
+#EXTINF:-1 tvg-name="临朐综合" group-title="📶 18.移动线路（山东）",临朐综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001085/index.m3u8
+#EXTINF:-1 tvg-name="安丘综合" group-title="📶 18.移动线路（山东）",安丘综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001015/index.m3u8
+#EXTINF:-1 tvg-name="昌乐新闻" group-title="📶 18.移动线路（山东）",昌乐新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001033/index.m3u8
+#EXTINF:-1 tvg-name="昌邑综合" group-title="📶 18.移动线路（山东）",昌邑综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001083/index.m3u8
+#EXTINF:-1 tvg-name="高密综合" group-title="📶 18.移动线路（山东）",高密综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001089/index.m3u8
+#EXTINF:-1 tvg-name="奎文频道" group-title="📶 18.移动线路（山东）",奎文频道
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001027/index.m3u8
+#EXTINF:-1 tvg-name="青州综合" group-title="📶 18.移动线路（山东）",青州综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001042/index.m3u8
+#EXTINF:-1 tvg-name="青州文化旅游" group-title="📶 18.移动线路（山东）",青州文化旅游
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001057/index.m3u8
+#EXTINF:-1 tvg-name="寿光综合" group-title="📶 18.移动线路（山东）",寿光综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001000/index.m3u8
+#EXTINF:-1 tvg-name="寿光蔬菜" group-title="📶 18.移动线路（山东）",寿光蔬菜
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001045/index.m3u8
+#EXTINF:-1 tvg-name="诸城综合" group-title="📶 18.移动线路（山东）",诸城综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001004/index.m3u8
+#EXTINF:-1 tvg-name="潍坊高新" group-title="📶 18.移动线路（山东）",潍坊高新
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001106/index.m3u8
+#EXTINF:-1 tvg-name="商河综合" group-title="📶 18.移动线路（山东）",商河综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001008/index.m3u8
+#EXTINF:-1 tvg-name="平阴综合" group-title="📶 18.移动线路（山东）",平阴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001050/index.m3u8
+#EXTINF:-1 tvg-name="济阳综合" group-title="📶 18.移动线路（山东）",济阳综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001030/index.m3u8
+#EXTINF:-1 tvg-name="莱钢综合" group-title="📶 18.移动线路（山东）",莱钢综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001115/index.m3u8
+#EXTINF:-1 tvg-name="长清综合" group-title="📶 18.移动线路（山东）",长清综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001018/index.m3u8
+#EXTINF:-1 tvg-name="历城综合" group-title="📶 18.移动线路（山东）",历城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001105/index.m3u8
+#EXTINF:-1 tvg-name="章丘综合" group-title="📶 18.移动线路（山东）",章丘综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001073/index.m3u8
+#EXTINF:-1 tvg-name="胶州综合" group-title="📶 18.移动线路（山东）",胶州综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001074/index.m3u8
+#EXTINF:-1 tvg-name="莱西综合" group-title="📶 18.移动线路（山东）",莱西综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001067/index.m3u8
+#EXTINF:-1 tvg-name="崂山综合" group-title="📶 18.移动线路（山东）",崂山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001022/index.m3u8
+#EXTINF:-1 tvg-name="平度综合" group-title="📶 18.移动线路（山东）",平度综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001054/index.m3u8
+#EXTINF:-1 tvg-name="即墨新闻" group-title="📶 18.移动线路（山东）",即墨新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001080/index.m3u8
+#EXTINF:-1 tvg-name="黄岛生活" group-title="📶 18.移动线路（山东）",黄岛生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001087/index.m3u8
+#EXTINF:-1 tvg-name="黄岛综合" group-title="📶 18.移动线路（山东）",黄岛综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001086/index.m3u8
+#EXTINF:-1 tvg-name="栖霞综合" group-title="📶 18.移动线路（山东）",栖霞综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001055/index.m3u8
+#EXTINF:-1 tvg-name="招远综合" group-title="📶 18.移动线路（山东）",招远综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001113/index.m3u8
+#EXTINF:-1 tvg-name="蓬莱综合" group-title="📶 18.移动线路（山东）",蓬莱综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001088/index.m3u8
+#EXTINF:-1 tvg-name="长岛综合" group-title="📶 18.移动线路（山东）",长岛综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001090/index.m3u8
+#EXTINF:-1 tvg-name="海阳综合" group-title="📶 18.移动线路（山东）",海阳综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001091/index.m3u8
+#EXTINF:-1 tvg-name="海阳综艺" group-title="📶 18.移动线路（山东）",海阳综艺
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001092/index.m3u8
+#EXTINF:-1 tvg-name="牟平生活" group-title="📶 18.移动线路（山东）",牟平生活
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001077/index.m3u8
+#EXTINF:-1 tvg-name="牟平综合" group-title="📶 18.移动线路（山东）",牟平综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001076/index.m3u8
+#EXTINF:-1 tvg-name="龙口综合" group-title="📶 18.移动线路（山东）",龙口综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com/10.23.223.28:8081/00/SNM/CHANNEL00001005/index.m3u8
+#EXTINF:-1 tvg-name="滕州综合" group-title="📶 18.移动线路（山东）",滕州综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001028/index.m3u8
+#EXTINF:-1 tvg-name="广饶综合" group-title="📶 18.移动线路（山东）",广饶综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001043/index.m3u8
+#EXTINF:-1 tvg-name="莒县综合" group-title="📶 18.移动线路（山东）",莒县综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001014/index.m3u8
+#EXTINF:-1 tvg-name="岚山综合" group-title="📶 18.移动线路（山东）",岚山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001044/index.m3u8
+#EXTINF:-1 tvg-name="五莲新闻" group-title="📶 18.移动线路（山东）",五莲新闻
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001068/index.m3u8
+#EXTINF:-1 tvg-name="乳山综合" group-title="📶 18.移动线路（山东）",乳山综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001049/index.m3u8
+#EXTINF:-1 tvg-name="荣成综合" group-title="📶 18.移动线路（山东）",荣成综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001053/index.m3u8
+#EXTINF:-1 tvg-name="文登综合" group-title="📶 18.移动线路（山东）",文登综合
+http://ucdn-zte.sd.chinamobile.com:8089/shandong_cabletv.live.zte.com////CHANNEL00001017/index.m3u8
+#EXTINF:-1 tvg-name="惠民综合" group-title="📶 18.移动线路（山东）",惠民综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001009/index.m3u8
+#EXTINF:-1 tvg-name="邹平综合" group-title="📶 18.移动线路（山东）",邹平综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001058/index.m3u8
+#EXTINF:-1 tvg-name="阳信综合" group-title="📶 18.移动线路（山东）",阳信综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001036/index.m3u8
+#EXTINF:-1 tvg-name="无棣综合" group-title="📶 18.移动线路（山东）",无棣综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001024/index.m3u8
+#EXTINF:-1 tvg-name="沾化综合" group-title="📶 18.移动线路（山东）",沾化综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001035/index.m3u8
+#EXTINF:-1 tvg-name="博兴综合" group-title="📶 18.移动线路（山东）",博兴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001102/index.m3u8
+#EXTINF:-1 tvg-name="临邑综合" group-title="📶 18.移动线路（山东）",临邑综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001104/index.m3u8
+#EXTINF:-1 tvg-name="夏津综合" group-title="📶 18.移动线路（山东）",夏津综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001069/index.m3u8
+#EXTINF:-1 tvg-name="宁津综合" group-title="📶 18.移动线路（山东）",宁津综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001003/index.m3u8
+#EXTINF:-1 tvg-name="武城综合" group-title="📶 18.移动线路（山东）",武城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001059/index.m3u8
+#EXTINF:-1 tvg-name="禹城综合" group-title="📶 18.移动线路（山东）",禹城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001061/index.m3u8
+#EXTINF:-1 tvg-name="禹城综艺" group-title="📶 18.移动线路（山东）",禹城综艺
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001062/index.m3u8
+#EXTINF:-1 tvg-name="齐河综合" group-title="📶 18.移动线路（山东）",齐河综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001056/index.m3u8
+#EXTINF:-1 tvg-name="平原综合" group-title="📶 18.移动线路（山东）",平原综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001064/index.m3u8
+#EXTINF:-1 tvg-name="陵城综合" group-title="📶 18.移动线路（山东）",陵城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001082/index.m3u8
+#EXTINF:-1 tvg-name="夏津公共" group-title="📶 18.移动线路（山东）",夏津公共
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001070/index.m3u8
+#EXTINF:-1 tvg-name="东阿综合" group-title="📶 18.移动线路（山东）",东阿综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001093/index.m3u8
+#EXTINF:-1 tvg-name="临清综合" group-title="📶 18.移动线路（山东）",临清综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001103/index.m3u8
+#EXTINF:-1 tvg-name="冠县综合" group-title="📶 18.移动线路（山东）",冠县综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001040/index.m3u8
+#EXTINF:-1 tvg-name="茌平综合" group-title="📶 18.移动线路（山东）",茌平综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001048/index.m3u8
+#EXTINF:-1 tvg-name="莘县综合" group-title="📶 18.移动线路（山东）",莘县综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001047/index.m3u8
+#EXTINF:-1 tvg-name="东昌综合" group-title="📶 18.移动线路（山东）",东昌综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001119/index.m3u8
+#EXTINF:-1 tvg-name="临沭综合" group-title="📶 18.移动线路（山东）",临沭综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001094/index.m3u8
+#EXTINF:-1 tvg-name="兰陵公共" group-title="📶 18.移动线路（山东）",兰陵公共
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001095/index.m3u8
+#EXTINF:-1 tvg-name="兰陵综合" group-title="📶 18.移动线路（山东）",兰陵综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001032/index.m3u8
+#EXTINF:-1 tvg-name="沂南综合" group-title="📶 18.移动线路（山东）",沂南综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001096/index.m3u8
+#EXTINF:-1 tvg-name="沂水生活" group-title="📶 18.移动线路（山东）",沂水生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001099/index.m3u8
+#EXTINF:-1 tvg-name="沂水综合" group-title="📶 18.移动线路（山东）",沂水综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001098/index.m3u8
+#EXTINF:-1 tvg-name="河东综合" group-title="📶 18.移动线路（山东）",河东综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001109/index.m3u8
+#EXTINF:-1 tvg-name="红色影视" group-title="📶 18.移动线路（山东）",红色影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001097/index.m3u8
+#EXTINF:-1 tvg-name="莒南综合" group-title="📶 18.移动线路（山东）",莒南综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001011/index.m3u8
+#EXTINF:-1 tvg-name="泰山综合" group-title="📶 18.移动线路（山东）",泰山综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001114/index.m3u8
+#EXTINF:-1 tvg-name="岱岳综合" group-title="📶 18.移动线路（山东）",岱岳综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001013/index.m3u8
+#EXTINF:-1 tvg-name="新泰新闻" group-title="📶 18.移动线路（山东）",新泰新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001029/index.m3u8
+#EXTINF:-1 tvg-name="新泰乡村" group-title="📶 18.移动线路（山东）",新泰乡村
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001066/index.m3u8
+#EXTINF:-1 tvg-name="蒙阴综合" group-title="📶 18.移动线路（山东）",蒙阴综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001031/index.m3u8
+#EXTINF:-1 tvg-name="肥城综合" group-title="📶 18.移动线路（山东）",肥城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001039/index.m3u8
+#EXTINF:-1 tvg-name="东平综合" group-title="📶 18.移动线路（山东）",东平综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001001/index.m3u8
+#EXTINF:-1 tvg-name="宁阳综合" group-title="📶 18.移动线路（山东）",宁阳综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001071/index.m3u8
+#EXTINF:-1 tvg-name="宁阳影视" group-title="📶 18.移动线路（山东）",宁阳影视
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001072/index.m3u8
+#EXTINF:-1 tvg-name="东明综合" group-title="📶 18.移动线路（山东）",东明综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001065/index.m3u8
+#EXTINF:-1 tvg-name="巨野新闻" group-title="📶 18.移动线路（山东）",巨野新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001046/index.m3u8
+#EXTINF:-1 tvg-name="郓城综合" group-title="📶 18.移动线路（山东）",郓城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001041/index.m3u8
+#EXTINF:-1 tvg-name="定陶综合" group-title="📶 18.移动线路（山东）",定陶综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001063/index.m3u8
+#EXTINF:-1 tvg-name="鄄城综合" group-title="📶 18.移动线路（山东）",鄄城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001084/index.m3u8
+#EXTINF:-1 tvg-name="单县综合" group-title="📶 18.移动线路（山东）",单县综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001079/index.m3u8
+#EXTINF:-1 tvg-name="微山综合" group-title="📶 18.移动线路（山东）",微山综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001078/index.m3u8
+#EXTINF:-1 tvg-name="任城生活" group-title="📶 18.移动线路（山东）",任城生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001112/index.m3u8
+#EXTINF:-1 tvg-name="任城综合" group-title="📶 18.移动线路（山东）",任城综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001111/index.m3u8
+#EXTINF:-1 tvg-name="兖州新闻" group-title="📶 18.移动线路（山东）",兖州新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001051/index.m3u8
+#EXTINF:-1 tvg-name="嘉祥新闻" group-title="📶 18.移动线路（山东）",嘉祥新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001016/index.m3u8
+#EXTINF:-1 tvg-name="曲阜新闻" group-title="📶 18.移动线路（山东）",曲阜新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001052/index.m3u8
+#EXTINF:-1 tvg-name="汶上综合" group-title="📶 18.移动线路（山东）",汶上综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001116/index.m3u8
+#EXTINF:-1 tvg-name="邹城新闻" group-title="📶 18.移动线路（山东）",邹城新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001038/index.m3u8
+#EXTINF:-1 tvg-name="鱼台新闻" group-title="📶 18.移动线路（山东）",鱼台新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001107/index.m3u8
+#EXTINF:-1 tvg-name="鱼台生活" group-title="📶 18.移动线路（山东）",鱼台生活
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001108/index.m3u8
+#EXTINF:-1 tvg-name="梁山综合" group-title="📶 18.移动线路（山东）",梁山综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001075/index.m3u8
+#EXTINF:-1 tvg-name="泗水综合" group-title="📶 18.移动线路（山东）",泗水综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001081/index.m3u8
+#EXTINF:-1 tvg-name="张店综合" group-title="📶 18.移动线路（山东）",张店综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001012/index.m3u8
+#EXTINF:-1 tvg-name="沂源综合" group-title="📶 18.移动线路（山东）",沂源综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001002/index.m3u8
+#EXTINF:-1 tvg-name="淄川新闻" group-title="📶 18.移动线路（山东）",淄川新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001007/index.m3u8
+#EXTINF:-1 tvg-name="高青综合" group-title="📶 18.移动线路（山东）",高青综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001023/index.m3u8
+#EXTINF:-1 tvg-name="桓台综合" group-title="📶 18.移动线路（山东）",桓台综合
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001020/index.m3u8
+#EXTINF:-1 tvg-name="周村新闻" group-title="📶 18.移动线路（山东）",周村新闻
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001019/index.m3u8
+#EXTINF:-1 tvg-name="临淄TV-1" group-title="📶 18.移动线路（山东）",临淄TV-1
+http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001021/index.m3u8
